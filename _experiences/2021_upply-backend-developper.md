@@ -1,7 +1,7 @@
 ---
 title: Développeur Backend PHP Symfony
 company: Upply
-start-date: 09/2026
+start-date: 09/2021
 end-date: 2026
 location: Levallois-Perret, France
 tech:
